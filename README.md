@@ -1,10 +1,11 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:1A1A1A,100:0D0D0D&height=260&section=header&text=ADNAN%20ALI&fontSize=60&fontColor=FFD700&animation=fadeIn&fontAlignY=38&desc=WordPress%20Developer%20•%20SEO%20Specialist%20•%20Digital%20Marketer%20•%20Web%20Developer&descAlignY=58&descSize=18&descColor=E5C158" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:1A1A1A,100:0D0D0D&height=260&section=header&text=ADNAN%20ALI&fontSize=60&fontColor=10B981&animation=fadeIn&fontAlignY=38&desc=WordPress%20Developer%20•%20SEO%20Specialist%20•%20Digital%20Marketer%20•%20Web%20Developer&descAlignY=58&descSize=18&descColor=6EE7B7" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=800&lines=Building+Websites+That+Perform;Optimizing+for+Search+%26+Speed;WordPress+%2B+SEO+%2B+Digital+Marketing;Designed+for+Growth" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=800&lines=Building+Websites+That+Perform;Optimizing+for+Search+%26+Speed;WordPress+%2B+SEO+%2B+Digital+Marketing;Designed+for+Growth" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -13,32 +14,28 @@
 <br/>
 
 <a href="https://adnanaliagency.site/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-View%20My%20Work-FFD700?style=for-the-badge&logo=googlechrome&logoColor=0D0D0D" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-View%20My%20Work-10B981?style=for-the-badge&logo=googlechrome&logoColor=0D0D0D" />
 </a>
 <a href="https://github.com/adnanali26">
-  <img src="https://img.shields.io/badge/GITHUB-Follow%20Me-1A1A1A?style=for-the-badge&logo=github&logoColor=FFD700" />
+  <img src="https://img.shields.io/badge/GITHUB-Follow%20Me-1A1A1A?style=for-the-badge&logo=github&logoColor=10B981" />
 </a>
 <a href="https://wa.me/923042695331">
   <img src="https://img.shields.io/badge/WHATSAPP-Message%20Me-1A1A1A?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
 </a>
 <a href="mailto:adnanalichuhdary@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-Get%20In%20Touch-1A1A1A?style=for-the-badge&logo=gmail&logoColor=FFD700" />
+  <img src="https://img.shields.io/badge/EMAIL-Get%20In%20Touch-1A1A1A?style=for-the-badge&logo=gmail&logoColor=10B981" />
 </a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=adnanali26&color=FFD700&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=adnanali26&color=10B981&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 About Me
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 About Me</h2>
 <div align="center">
 
 <table>
@@ -67,14 +64,10 @@ I focus on realistic, sustainable results — clean development, solid technical
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 My Philosophy
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 My Philosophy</h2>
 <div align="center">
 
 | Principle | What It Means |
@@ -87,14 +80,10 @@ I focus on realistic, sustainable results — clean development, solid technical
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 What I Do
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 What I Do</h2>
 <div align="center">
 
 <table width="100%">
@@ -156,76 +145,64 @@ Fast, structured, mobile-ready websites.
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Skills & Technologies
-
-### 🖥️ Web Development Skills
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Skills &amp; Technologies</h2>
+<h3>🖥️ Web Development Skills</h3>
 <div align="center">
 
-![WordPress](https://img.shields.io/badge/WordPress-1A1A1A?style=for-the-badge&logo=wordpress&logoColor=FFD700)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-1A1A1A?style=for-the-badge&logo=woocommerce&logoColor=FFD700)
-![Elementor](https://img.shields.io/badge/Elementor-1A1A1A?style=for-the-badge&logo=elementor&logoColor=FFD700)
-![HTML5](https://img.shields.io/badge/HTML5-1A1A1A?style=for-the-badge&logo=html5&logoColor=FFD700)
-![CSS3](https://img.shields.io/badge/CSS3-1A1A1A?style=for-the-badge&logo=css3&logoColor=FFD700)
+![WordPress](https://img.shields.io/badge/WordPress-1A1A1A?style=for-the-badge&logo=wordpress&logoColor=10B981)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-1A1A1A?style=for-the-badge&logo=woocommerce&logoColor=10B981)
+![Elementor](https://img.shields.io/badge/Elementor-1A1A1A?style=for-the-badge&logo=elementor&logoColor=10B981)
+![HTML5](https://img.shields.io/badge/HTML5-1A1A1A?style=for-the-badge&logo=html5&logoColor=10B981)
+![CSS3](https://img.shields.io/badge/CSS3-1A1A1A?style=for-the-badge&logo=css3&logoColor=10B981)
 
 </div>
 
-### 🔍 SEO Skills
-
+<h3>🔍 SEO Skills</h3>
 <div align="center">
 
-![Technical SEO](https://img.shields.io/badge/Technical%20SEO-1A1A1A?style=for-the-badge&logo=googlesearchconsole&logoColor=FFD700)
-![On-Page SEO](https://img.shields.io/badge/On--Page%20SEO-1A1A1A?style=for-the-badge&logo=seo&logoColor=FFD700)
-![Off-Page SEO](https://img.shields.io/badge/Off--Page%20SEO-1A1A1A?style=for-the-badge&logo=seo&logoColor=FFD700)
-![SEO Audits](https://img.shields.io/badge/SEO%20Audits-1A1A1A?style=for-the-badge&logo=seo&logoColor=FFD700)
-![Keyword Research](https://img.shields.io/badge/Keyword%20Research-1A1A1A?style=for-the-badge&logo=seo&logoColor=FFD700)
-![Content Optimization](https://img.shields.io/badge/Content%20Optimization-1A1A1A?style=for-the-badge&logo=seo&logoColor=FFD700)
+![Technical SEO](https://img.shields.io/badge/Technical%20SEO-1A1A1A?style=for-the-badge&logo=googlesearchconsole&logoColor=10B981)
+![On-Page SEO](https://img.shields.io/badge/On--Page%20SEO-1A1A1A?style=for-the-badge&logo=seo&logoColor=10B981)
+![Off-Page SEO](https://img.shields.io/badge/Off--Page%20SEO-1A1A1A?style=for-the-badge&logo=seo&logoColor=10B981)
+![SEO Audits](https://img.shields.io/badge/SEO%20Audits-1A1A1A?style=for-the-badge&logo=seo&logoColor=10B981)
+![Keyword Research](https://img.shields.io/badge/Keyword%20Research-1A1A1A?style=for-the-badge&logo=seo&logoColor=10B981)
+![Content Optimization](https://img.shields.io/badge/Content%20Optimization-1A1A1A?style=for-the-badge&logo=seo&logoColor=10B981)
 
 </div>
 
-### 📈 Digital Marketing Skills
-
+<h3>📈 Digital Marketing Skills</h3>
 <div align="center">
 
-![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-1A1A1A?style=for-the-badge&logo=googleads&logoColor=FFD700)
-![Content Strategy](https://img.shields.io/badge/Content%20Strategy-1A1A1A?style=for-the-badge&logo=readdotcv&logoColor=FFD700)
-![Search Visibility](https://img.shields.io/badge/Search%20Visibility-1A1A1A?style=for-the-badge&logo=google&logoColor=FFD700)
-![Website Growth](https://img.shields.io/badge/Website%20Growth-1A1A1A?style=for-the-badge&logo=trendingup&logoColor=FFD700)
+![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-1A1A1A?style=for-the-badge&logo=googleads&logoColor=10B981)
+![Content Strategy](https://img.shields.io/badge/Content%20Strategy-1A1A1A?style=for-the-badge&logo=readdotcv&logoColor=10B981)
+![Search Visibility](https://img.shields.io/badge/Search%20Visibility-1A1A1A?style=for-the-badge&logo=google&logoColor=10B981)
+![Website Growth](https://img.shields.io/badge/Website%20Growth-1A1A1A?style=for-the-badge&logo=trendingup&logoColor=10B981)
 
 </div>
 
-### 🛠️ SEO & Performance Tools
-
+<h3>🛠️ SEO &amp; Performance Tools</h3>
 <div align="center">
 
-![Ahrefs](https://img.shields.io/badge/Ahrefs-1A1A1A?style=for-the-badge&logo=ahrefs&logoColor=FFD700)
-![Semrush](https://img.shields.io/badge/Semrush-1A1A1A?style=for-the-badge&logo=semrush&logoColor=FFD700)
-![Screaming Frog](https://img.shields.io/badge/Screaming%20Frog-1A1A1A?style=for-the-badge&logo=frog&logoColor=FFD700)
-![Rank Math](https://img.shields.io/badge/Rank%20Math-1A1A1A?style=for-the-badge&logo=rankmath&logoColor=FFD700)
-![Yoast SEO](https://img.shields.io/badge/Yoast%20SEO-1A1A1A?style=for-the-badge&logo=yoast&logoColor=FFD700)
-![PageSpeed](https://img.shields.io/badge/PageSpeed-1A1A1A?style=for-the-badge&logo=googlepagespeedinsights&logoColor=FFD700)
-![Core Web Vitals](https://img.shields.io/badge/Core%20Web%20Vitals-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=FFD700)
+![Ahrefs](https://img.shields.io/badge/Ahrefs-1A1A1A?style=for-the-badge&logo=ahrefs&logoColor=10B981)
+![Semrush](https://img.shields.io/badge/Semrush-1A1A1A?style=for-the-badge&logo=semrush&logoColor=10B981)
+![Screaming Frog](https://img.shields.io/badge/Screaming%20Frog-1A1A1A?style=for-the-badge&logo=frog&logoColor=10B981)
+![Rank Math](https://img.shields.io/badge/Rank%20Math-1A1A1A?style=for-the-badge&logo=rankmath&logoColor=10B981)
+![Yoast SEO](https://img.shields.io/badge/Yoast%20SEO-1A1A1A?style=for-the-badge&logo=yoast&logoColor=10B981)
+![PageSpeed](https://img.shields.io/badge/PageSpeed-1A1A1A?style=for-the-badge&logo=googlepagespeedinsights&logoColor=10B981)
+![Core Web Vitals](https://img.shields.io/badge/Core%20Web%20Vitals-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=10B981)
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 My Workflow
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 My Workflow</h2>
 <div align="center">
 
-```
-   DISCOVER
+
+<pre><code>   DISCOVER
       ↓
     PLAN
       ↓
@@ -238,28 +215,53 @@ Fast, structured, mobile-ready websites.
     RANK
       ↓
     GROW
-```
+</code></pre>
+
 
 </div>
 
-| Stage | Focus |
-|:---:|:---|
-| 🔎 **Discover** | Understanding the business, goals, and target audience |
-| 🗺️ **Plan** | Mapping site structure, content, and SEO strategy |
-| 🎨 **Design** | Crafting a clean, conversion-focused layout |
-| 🏗️ **Build** | Developing on WordPress with clean, scalable code |
-| ⚡ **Optimize** | Improving speed, Core Web Vitals, and technical health |
-| 🔍 **Rank** | Implementing on-page, off-page, and technical SEO |
-| 📈 **Grow** | Ongoing improvement of visibility and performance |
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Why Work With Me
-
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Stage</th>
+<th style="text-align: left;">Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">🔎 <strong>Discover</strong></td>
+<td style="text-align: left;">Understanding the business, goals, and target audience</td>
+</tr>
+<tr>
+<td style="text-align: center;">🗺️ <strong>Plan</strong></td>
+<td style="text-align: left;">Mapping site structure, content, and SEO strategy</td>
+</tr>
+<tr>
+<td style="text-align: center;">🎨 <strong>Design</strong></td>
+<td style="text-align: left;">Crafting a clean, conversion-focused layout</td>
+</tr>
+<tr>
+<td style="text-align: center;">🏗️ <strong>Build</strong></td>
+<td style="text-align: left;">Developing on WordPress with clean, scalable code</td>
+</tr>
+<tr>
+<td style="text-align: center;">⚡ <strong>Optimize</strong></td>
+<td style="text-align: left;">Improving speed, Core Web Vitals, and technical health</td>
+</tr>
+<tr>
+<td style="text-align: center;">🔍 <strong>Rank</strong></td>
+<td style="text-align: left;">Implementing on-page, off-page, and technical SEO</td>
+</tr>
+<tr>
+<td style="text-align: center;">📈 <strong>Grow</strong></td>
+<td style="text-align: left;">Ongoing improvement of visibility and performance</td>
+</tr>
+</tbody>
+</table>
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Why Work With Me</h2>
 <div align="center">
 
 <table>
@@ -276,14 +278,10 @@ Most developers build websites. Most SEOs optimize what already exists. I do bot
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Experience & Credentials
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Experience &amp; Credentials</h2>
 <div align="center">
 
 <table>
@@ -321,14 +319,10 @@ SEO • Marketing • Dev
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Featured Projects
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Featured Projects</h2>
 <div align="center">
 
 <table width="100%">
@@ -390,18 +384,14 @@ A service-based website project combining WordPress development with an on-page 
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 SEO Expertise
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 SEO Expertise</h2>
 <div align="center">
 
-```
-   TECHNICAL SEO
+
+<pre><code>   TECHNICAL SEO
         ↓
   WEBSITE AUDIT
         ↓
@@ -417,8 +407,9 @@ TECHNICAL IMPROVEMENTS
         ↓
 PERFORMANCE OPTIMIZATION
         ↓
-MONITORING & GROWTH
-```
+MONITORING &amp; GROWTH
+</code></pre>
+
 
 </div>
 
@@ -437,18 +428,14 @@ MONITORING & GROWTH
 <tr><td><b>👁️ Search Visibility</b></td><td>Improving how consistently and prominently a site appears in search results.</td></tr>
 </table>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Digital Marketing
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Digital Marketing</h2>
 <div align="center">
 
-```
-  AUDIENCE
+
+<pre><code>  AUDIENCE
      ↓
   STRATEGY
      ↓
@@ -461,20 +448,16 @@ MONITORING & GROWTH
 CONVERSION
      ↓
    GROWTH
-```
+</code></pre>
+
 
 </div>
 
-A website, SEO, and digital marketing work best as one system. **Development** provides the technical foundation, **SEO** makes it visible, and **digital marketing** turns that visibility into an ongoing strategy — built around your audience, your content, and your growth goals.
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Performance
-
+<p>A website, SEO, and digital marketing work best as one system. <strong>Development</strong> provides the technical foundation, <strong>SEO</strong> makes it visible, and <strong>digital marketing</strong> turns that visibility into an ongoing strategy — built around your audience, your content, and your growth goals.</p>
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Performance</h2>
 <div align="center">
 
 <table>
@@ -496,14 +479,10 @@ Performance isn't an add-on — it's built into every website from the start, fo
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Design & User Experience
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Design &amp; User Experience</h2>
 <div align="center">
 
 Good design is more than colors — it's how well a site communicates and converts.
@@ -519,14 +498,10 @@ Good design is more than colors — it's how well a site communicates and conver
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Core Stack
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Core Stack</h2>
 <div align="center">
 
 | Category | Stack |
@@ -542,38 +517,31 @@ Good design is more than colors — it's how well a site communicates and conver
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 What Makes My Approach Different
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 What Makes My Approach Different</h2>
 <div align="center">
 
-```
-     WEBSITE
+
+<pre><code>     WEBSITE
         ↓
 DESIGN + SEO + PERFORMANCE
         ↓
   DIGITAL STRATEGY
         ↓
   BUSINESS GROWTH
-```
+</code></pre>
+
 
 Most projects treat design, SEO, and performance as separate phases handled by separate people. I build them together from day one — so the website isn't just launched, it's launched **ready to rank, load fast, and support a real digital strategy**.
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Results-Focused Mindset
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Results-Focused Mindset</h2>
 <div align="center">
 
 | Focus | Meaning |
@@ -586,73 +554,58 @@ Most projects treat design, SEO, and performance as separate phases handled by s
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Who I Help
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Who I Help</h2>
 <div align="center">
 
-![Businesses](https://img.shields.io/badge/Businesses-1A1A1A?style=for-the-badge&logoColor=FFD700)
-![Brands](https://img.shields.io/badge/Brands-1A1A1A?style=for-the-badge&logoColor=FFD700)
-![Individuals](https://img.shields.io/badge/Individuals-1A1A1A?style=for-the-badge&logoColor=FFD700)
-![Service Businesses](https://img.shields.io/badge/Service%20Businesses-1A1A1A?style=for-the-badge&logoColor=FFD700)
-![Online Stores](https://img.shields.io/badge/Online%20Stores-1A1A1A?style=for-the-badge&logoColor=FFD700)
-![Professionals](https://img.shields.io/badge/Professionals-1A1A1A?style=for-the-badge&logoColor=FFD700)
+![Businesses](https://img.shields.io/badge/Businesses-1A1A1A?style=for-the-badge&logoColor=10B981)
+![Brands](https://img.shields.io/badge/Brands-1A1A1A?style=for-the-badge&logoColor=10B981)
+![Individuals](https://img.shields.io/badge/Individuals-1A1A1A?style=for-the-badge&logoColor=10B981)
+![Service Businesses](https://img.shields.io/badge/Service%20Businesses-1A1A1A?style=for-the-badge&logoColor=10B981)
+![Online Stores](https://img.shields.io/badge/Online%20Stores-1A1A1A?style=for-the-badge&logoColor=10B981)
+![Professionals](https://img.shields.io/badge/Professionals-1A1A1A?style=for-the-badge&logoColor=10B981)
 
 I help **businesses, brands, individuals, service businesses, online stores, and professionals** build websites that are technically solid, optimized for search, and positioned for real digital growth.
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Current Focus
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Current Focus</h2>
 <div align="center">
 
-```
-🔨 WordPress Development
+
+<pre><code>🔨 WordPress Development
 🔍 SEO Services
 📈 Digital Marketing
 🌐 Web Development
 ⚡ Website Performance
 ✨ Modern Website Experiences
-🚀 SEO & Website Optimization
-```
+🚀 SEO &amp; Website Optimization
+</code></pre>
+
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Explore My Work
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Explore My Work</h2>
 <div align="center">
 
 <a href="https://adnanaliagency.site/">
-  <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-Explore%20My%20Work-FFD700?style=for-the-badge&logo=firefoxbrowser&logoColor=0D0D0D" />
+  <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-Explore%20My%20Work-10B981?style=for-the-badge&logo=firefoxbrowser&logoColor=0D0D0D" />
 </a>
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Let's Work Together
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Let's Work Together</h2>
 <div align="center">
 
 Looking for a **WordPress website**, an **SEO audit**, ongoing **SEO services**, **digital marketing** support, **web development**, or **website performance** improvements?
@@ -665,45 +618,22 @@ I'd be glad to help you build something that's fast, structured, visible, and ma
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=adnanali26&show_icons=true&count_private=true&hide_border=true&bg_color=0D0D0D&title_color=FFD700&icon_color=FFD700&text_color=E5C158&ring_color=FFD700" height="165"/>
-<img src="https://streak-stats.demolab.com?user=adnanali26&hide_border=true&background=0D0D0D&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&sideLabels=E5C158&currStreakNum=FFFFFF&sideNums=E5C158&dates=E5C158" height="165"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnanali26&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FFD700&text_color=E5C158" height="165"/>
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=2&section=header" width="100%"/>
-
-<br/>
-
-## 🟡 Contact
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=rect&color=10B981&height=2&section=header" width="100%"/></p>
+<p><br/></p>
+<h2>🟢 Contact</h2>
 <div align="center">
 
 <table>
 <tr>
 <td align="center">
 <a href="https://adnanaliagency.site/">
-<img src="https://img.shields.io/badge/Portfolio-adnanaliagency.site-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=FFD700"/>
+<img src="https://img.shields.io/badge/Portfolio-adnanaliagency.site-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=10B981"/>
 </a>
 </td>
 <td align="center">
 <a href="https://github.com/adnanali26">
-<img src="https://img.shields.io/badge/GitHub-@adnanali26-1A1A1A?style=for-the-badge&logo=github&logoColor=FFD700"/>
+<img src="https://img.shields.io/badge/GitHub-@adnanali26-1A1A1A?style=for-the-badge&logo=github&logoColor=10B981"/>
 </a>
 </td>
 </tr>
@@ -715,7 +645,7 @@ I'd be glad to help you build something that's fast, structured, visible, and ma
 </td>
 <td align="center">
 <a href="mailto:adnanalichuhdary@gmail.com">
-<img src="https://img.shields.io/badge/Email-adnanalichuhdary@gmail.com-1A1A1A?style=for-the-badge&logo=gmail&logoColor=FFD700"/>
+<img src="https://img.shields.io/badge/Email-adnanalichuhdary@gmail.com-1A1A1A?style=for-the-badge&logo=gmail&logoColor=10B981"/>
 </a>
 </td>
 </tr>
@@ -729,19 +659,19 @@ I'd be glad to help you build something that's fast, structured, visible, and ma
 
 **Available For:**
 
-![WordPress Projects](https://img.shields.io/badge/WordPress%20Projects-FFD700?style=flat-square&logoColor=0D0D0D)
-![SEO Projects](https://img.shields.io/badge/SEO%20Projects-FFD700?style=flat-square&logoColor=0D0D0D)
-![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-FFD700?style=flat-square&logoColor=0D0D0D)
-![Web Development](https://img.shields.io/badge/Web%20Development-FFD700?style=flat-square&logoColor=0D0D0D)
+![WordPress Projects](https://img.shields.io/badge/WordPress%20Projects-10B981?style=flat-square&logoColor=0D0D0D)
+![SEO Projects](https://img.shields.io/badge/SEO%20Projects-10B981?style=flat-square&logoColor=0D0D0D)
+![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-10B981?style=flat-square&logoColor=0D0D0D)
+![Web Development](https://img.shields.io/badge/Web%20Development-10B981?style=flat-square&logoColor=0D0D0D)
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:1A1A1A,100:0D0D0D&height=200&section=footer&text=Adnan%20Ali&fontSize=42&fontColor=FFD700&animation=fadeIn&fontAlignY=45&desc=WordPress%20Developer%20•%20SEO%20Specialist%20•%20Digital%20Marketer%20•%20Web%20Developer&descAlignY=68&descSize=15&descColor=E5C158" width="100%"/>
-
+<p><br/></p>
+<p><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:1A1A1A,100:0D0D0D&height=200&section=footer&text=Adnan%20Ali&fontSize=42&fontColor=10B981&animation=fadeIn&fontAlignY=45&desc=WordPress%20Developer%20•%20SEO%20Specialist%20•%20Digital%20Marketer%20•%20Web%20Developer&descAlignY=68&descSize=15&descColor=6EE7B7" width="100%"/></p>
 <div align="center">
 
 **"Let's build something powerful."**
 
 </div>
+</body>
+</html>
